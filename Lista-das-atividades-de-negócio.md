@@ -1,6 +1,6 @@
 # Lista das atividades de negócio
 
-## Pessoa com interesse em contribuir em um projeto
+## Pessoa interessada em contribuir em um projeto
 
 - Definição do perfil
 - Seleciona um projeto
