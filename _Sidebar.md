@@ -3,3 +3,5 @@
 - [Integrantes](https://github.com/brunoorlandin/projetocc5511/wiki/Grupo)
 
 Entendendo o cenário de negócio
+
+- [Lista das atividades de negócio](https://github.com/brunoorlandin/projetocc5511/wiki/Lista-das-atividades-de-neg%C3%B3cio)
