@@ -1,1 +1,1 @@
-Conectar pessoas e suas idéias.
+# Nome do projeto
