@@ -1,7 +1,7 @@
-Augusto 
+Augusto Farina
 
 Bruno Orlandin
 
-Shawn
+Shawn Kawabe
 
 Vitor Souza
