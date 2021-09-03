@@ -1,4 +1,4 @@
-- [Página inicial](https://github.com/brunoorlandin/projetocc5511/wiki)
+- [Página inicial](https://github.com/brunoorlandin/projetocc5511/wiki/P%C3%A1gina-inicial)
 - [Descrição](https://github.com/brunoorlandin/projetocc5511/wiki/Descri%C3%A7%C3%A3o)
 - [Integrantes](https://github.com/brunoorlandin/projetocc5511/wiki/Grupo)
 
