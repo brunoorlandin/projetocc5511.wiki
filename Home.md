@@ -1,1 +1,1 @@
-![logo](https://raw.githubusercontent.com/brunoorlandin/projetocc5511/main/Logo2.png)
+![logo](https://raw.githubusercontent.com/brunoorlandin/projetocc5511/main/logo.png)
