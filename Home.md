@@ -1,1 +1,1 @@
-Nome do projeto
+![logo](https://raw.githubusercontent.com/brunoorlandin/projetocc5511/main/Logo2.png)

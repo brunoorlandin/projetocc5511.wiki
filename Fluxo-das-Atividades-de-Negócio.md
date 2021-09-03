@@ -2,6 +2,7 @@
 
 ## Visão da pessoa interessada em contribuir em um projeto
 
+![](https://raw.githubusercontent.com/brunoorlandin/projetocc5511/main/Pessoa%20Com%20interesse%20Diagrama.png)
 
 
 ---
