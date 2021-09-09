@@ -6,3 +6,10 @@ Entendendo o cenário de negócio
 
 - [Lista das atividades de negócio](https://github.com/brunoorlandin/projetocc5511/wiki/Lista-das-atividades-de-neg%C3%B3cio)
 - [Fluxo das Atividades de Negócio](https://github.com/brunoorlandin/projetocc5511/wiki/Fluxo-das-Atividades-de-Neg%C3%B3cio)
+
+Transformação digital do meu negócio
+
+- [Definição de habilidades](https://github.com/brunoorlandin/projetocc5511/wiki/Defini%C3%A7%C3%A3o-de-habilidades)
+- [Adequação do perfil do candidato com os projetos](https://github.com/brunoorlandin/projetocc5511/wiki/Adequa%C3%A7%C3%A3o-do-perfil-do-candidato-com-os-projetos)
+- [Análise da aplicação e do projeto](https://github.com/brunoorlandin/projetocc5511/wiki/An%C3%A1lise-da-aplica%C3%A7%C3%A3o-e-do-projeto)
+- [Especificação do projeto](https://github.com/brunoorlandin/projetocc5511/wiki/Especifica%C3%A7%C3%A3o-do-projeto)
