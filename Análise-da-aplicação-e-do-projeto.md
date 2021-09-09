@@ -1,0 +1,1 @@
+Análise da aplicação e do projeto
