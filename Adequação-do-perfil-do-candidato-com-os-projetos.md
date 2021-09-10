@@ -17,8 +17,3 @@
 
 ![](https://github.com/brunoorlandin/projetocc5511/blob/main/imagem_2021-09-09_221518.png)
 ***
-
-4. A importância do premium para o usuário
->_A quantidade de aplicações, facilita na hora da entrada em projetos que você tem interesse._
-
-![](https://github.com/brunoorlandin/projetocc5511/blob/main/imagem_2021-09-09_221459.png)
