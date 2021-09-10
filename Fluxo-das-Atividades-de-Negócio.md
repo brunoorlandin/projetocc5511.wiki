@@ -9,6 +9,6 @@
 
 ## Visão do administrador do projeto
 
-![](https://raw.githubusercontent.com/brunoorlandin/projetocc5511/main/ProjectAdministrator-1.png)
+![](https://raw.githubusercontent.com/brunoorlandin/projetocc5511/main/ProjectAdministrator.png)
 
 ---
