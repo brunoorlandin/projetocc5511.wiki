@@ -14,3 +14,7 @@ Transformação digital do meu negócio
 - [Análise da aplicação e do projeto](https://github.com/brunoorlandin/projetocc5511/wiki/An%C3%A1lise-da-aplica%C3%A7%C3%A3o-e-do-projeto)
 - [Especificação do projeto](https://github.com/brunoorlandin/projetocc5511/wiki/Especifica%C3%A7%C3%A3o-do-projeto)
 - [Apresentação do protótipo](https://github.com/brunoorlandin/projetocc5511/wiki/Apresenta%C3%A7%C3%A3o-do-prot%C3%B3tipo)
+
+Casos de uso
+
+[Diagrama de casos de uso](https://github.com/brunoorlandin/projetocc5511/wiki/Diagrama-de-casos-uso)
