@@ -1,29 +1,29 @@
 Dicionário de dados
 
-Casos de uso
+# Casos de uso
 
 1. Escolha do plano
 2. Aplicar para um projeto
 3. Publicar um projeto
 4. Seleção dos participantes
 
-Atores
+# Atores
 
-* Usuário
+1. Usuário
 
 Um usuário, que pode ao mesmo tempo, ser um pessoa com interesse e aplicar a um projeto, também pode ser criar um projeto e ser administrador do mesmo.
 
 Usos: 
 - Escolher um plano e altera-lo caso queira
 
-* Pessoa com interesse
+2. Pessoa com interesse
 
 Uma pessoa com interesse pode aplicar para um projeto que tenha mais afinidade, baseado em suas habilidades
 
 Usos:
 - Aplicar para um projeto quando desejar
 
-* Administrador do projeto
+3. Administrador do projeto
 
 Um administrador do projeto pode criar um projeto, listando quais as habilidades necessárias para ingressá-lo. Além disso, pode, também, fazer a seleção dos participantes que aplicarem para entrar em um projeto.
 
