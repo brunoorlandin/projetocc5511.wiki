@@ -10,5 +10,23 @@ Casos de uso
 Atores
 
 * Usuário
+
+Um usuário, que pode ao mesmo tempo, ser um pessoa com interesse e aplicar a um projeto, também pode ser criar um projeto e ser administrador do mesmo.
+
+Usos: 
+- Escolher um plano e altera-lo caso queira
+
 * Pessoa com interesse
+
+Uma pessoa com interesse pode aplicar para um projeto que tenha mais afinidade, baseado em suas habilidades
+
+Usos:
+- Aplicar para um projeto quando desejar
+
 * Administrador do projeto
+
+Um administrador do projeto pode criar um projeto, listando quais as habilidades necessárias para ingressá-lo. Além disso, pode, também, fazer a seleção dos participantes que aplicarem para entrar em um projeto.
+
+Usos:
+- Publicar um projeto
+- Selecionar os participantes que desejam colaborar com o projeto, decidindo se as habilidades do candidato são suficientes para serem aprovados
