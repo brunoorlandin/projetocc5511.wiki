@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/brunoorlandin/projetocc5511/main/Sele%C3%A7%C3%A3o%20dos%20Participantes.png)
