@@ -19,3 +19,7 @@ Casos de uso
 
 - [Dicionário de dados](https://github.com/brunoorlandin/projetocc5511/wiki/Dicion%C3%A1rio-de-dados)
 - [Diagrama de casos de uso](https://github.com/brunoorlandin/projetocc5511/wiki/Diagrama-de-casos-uso)
+
+Especificação dos casos de uso
+
+- [Aplicar para um projeto](https://github.com/brunoorlandin/projetocc5511/wiki/Aplicar-para-um-projeto)
