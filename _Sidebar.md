@@ -23,3 +23,4 @@ Casos de uso
 Especificação dos casos de uso
 
 - [Aplicar para um projeto](https://github.com/brunoorlandin/projetocc5511/wiki/Aplicar-para-um-projeto)
+- [Escolha do plano](https://github.com/brunoorlandin/projetocc5511/wiki/Escolha-do-plano)
