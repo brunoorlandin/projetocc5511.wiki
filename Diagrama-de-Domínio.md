@@ -1,1 +1,1 @@
-![Diagrama de domínio](https://raw.githubusercontent.com/brunoorlandin/projetocc5511/main/Diagrama%20de%20Dominio.png)
+![Diagrama de domínio](https://github.com/brunoorlandin/projetocc5511/blob/main/Diagrama%20de%20Dominio2.png)
