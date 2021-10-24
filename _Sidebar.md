@@ -26,5 +26,8 @@ Especificação dos casos de uso
 - [Escolha do plano](https://github.com/brunoorlandin/projetocc5511/wiki/Escolha-do-plano)
 - [Seleção dos participantes](https://github.com/brunoorlandin/projetocc5511/wiki/Sele%C3%A7%C3%A3o-dos-Participantes)
 
-[Diagrama de domínio](https://github.com/brunoorlandin/projetocc5511/wiki/Diagrama-de-Dom%C3%ADnio)
+Diagrama de Domínio
+
+- [Diagrama](https://github.com/brunoorlandin/projetocc5511/wiki/Diagrama-de-Dom%C3%ADnio)
+
 
