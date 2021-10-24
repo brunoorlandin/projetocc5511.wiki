@@ -29,5 +29,4 @@ Especificação dos casos de uso
 Diagrama de Domínio
 
 - [Diagrama](https://github.com/brunoorlandin/projetocc5511/wiki/Diagrama-de-Dom%C3%ADnio)
-
-
+- [Dicionário de dados](https://github.com/brunoorlandin/projetocc5511/wiki/Dicion%C3%A1rio-de-dados---Diagrama-de-dom%C3%ADnio)
