@@ -1,1 +1,1 @@
-![UC002 - Escolha do plano](https://raw.githubusercontent.com/brunoorlandin/projetocc5511/main/Sequencia%20de%20caso%20de%20uso%20-%20Escolha%20do%20plano.png)
+![UC002 - Escolha do plano](https://github.com/brunoorlandin/projetocc5511/blob/de19cd62f725f7a6a3822e578a8cc24e12a0d863/Sequencia%20de%20caso%20de%20uso%20-%20Escolha%20do%20plano.png)
