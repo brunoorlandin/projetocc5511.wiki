@@ -33,3 +33,4 @@ Diagrama de Domínio
 
 Modelos de Projeto
 - [UC001 - Aplicar para um projeto](https://github.com/brunoorlandin/projetocc5511/wiki/Modelo-de-Projeto---UC001)
+- [UC002 - Escolha do plano](https://github.com/brunoorlandin/projetocc5511/wiki/UC002---Escolha-do-plano)
