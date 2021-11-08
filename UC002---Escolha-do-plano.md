@@ -1,1 +1,1 @@
-<i>image
+![UC002 - Escolha do plano](https://raw.githubusercontent.com/brunoorlandin/projetocc5511/main/Sequencia%20de%20caso%20de%20uso%20-%20Escolha%20do%20plano.png)
