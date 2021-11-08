@@ -22,7 +22,7 @@ Casos de uso
 
 Especificação dos casos de uso
 
-- [UC001 - Aplicar para um projeto](https://github.com/brunoorlandin/projetocc5511/wiki/Aplicar-para-um-projeto)
+- [UC001 - Aplicar para um projeto](https://github.com/brunoorlandin/projetocc5511/wiki/UC001---Aplicar-para-um-projeto)
 - [UC002 - Escolha do plano](https://github.com/brunoorlandin/projetocc5511/wiki/Escolha-do-plano)
 - [UC003 - Seleção dos participantes](https://github.com/brunoorlandin/projetocc5511/wiki/Sele%C3%A7%C3%A3o-dos-Participantes)
 
