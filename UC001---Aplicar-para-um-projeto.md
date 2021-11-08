@@ -1,1 +1,1 @@
-![Especificação](https://raw.githubusercontent.com/brunoorlandin/projetocc5511/main/especificacao-1.png)
+![Especificação](https://raw.githubusercontent.com/brunoorlandin/projetocc5511/main/especificacao-2.png)
