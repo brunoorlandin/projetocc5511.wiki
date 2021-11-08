@@ -1,7 +1,7 @@
 # Caso de uso: [UC001 - Aplicar para um projeto](https://github.com/brunoorlandin/projetocc5511/wiki/UC001---Aplicar-para-um-projeto)
 
 # Diagrama de sequência
-![Diagrama de sequência](https://raw.githubusercontent.com/brunoorlandin/projetocc5511/main/sequeciadiagrama_UC001.png)
+![Diagrama de sequência](https://raw.githubusercontent.com/brunoorlandin/projetocc5511/main/sequeciadiagrama_UC001-2.png)
 
 # Protótipos
 
