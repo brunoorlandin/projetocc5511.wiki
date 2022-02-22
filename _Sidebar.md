@@ -25,6 +25,7 @@ Especificação dos casos de uso
 - [UC001 - Aplicar para um projeto](https://github.com/brunoorlandin/projetocc5511/wiki/UC001---Aplicar-para-um-projeto)
 - [UC002 - Escolha do plano](https://github.com/brunoorlandin/projetocc5511/wiki/Escolha-do-plano)
 - [UC003 - Seleção dos participantes](https://github.com/brunoorlandin/projetocc5511/wiki/Sele%C3%A7%C3%A3o-dos-Participantes)
+- [UC004 - Publicar um projeto](https://github.com/brunoorlandin/projetocc5511/wiki/UC004---Publicar-um-projeto)
 
 Diagrama de Domínio
 
