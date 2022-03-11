@@ -1,1 +1,1 @@
-![Diagrama de casos uso](https://raw.githubusercontent.com/brunoorlandin/projetocc5511/main/diagrama_casos_uso.png)
+![Diagrama de casos uso](https://raw.githubusercontent.com/brunoorlandin/projetocc5511/main/diagrama-casos-de-uso.png)
