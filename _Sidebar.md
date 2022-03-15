@@ -20,6 +20,10 @@ Casos de uso
 - [Dicionário de dados](https://github.com/brunoorlandin/projetocc5511/wiki/Dicion%C3%A1rio-de-dados)
 - [Diagrama de casos de uso](https://github.com/brunoorlandin/projetocc5511/wiki/Diagrama-de-casos-uso)
 
+Diagrama de classes
+
+- [Diagrama](https://github.com/brunoorlandin/projetocc5511/wiki/Diagrama-de-Classes)
+
 Especificação dos casos de uso
 
 - [UC001 - Aplicar para um projeto](https://github.com/brunoorlandin/projetocc5511/wiki/UC001---Aplicar-para-um-projeto)
