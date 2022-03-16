@@ -6,6 +6,7 @@ Dicionário de dados
 2. Aplicar para um projeto
 3. Publicar um projeto
 4. Seleção dos participantes
+5. Cadastro
 
 # Atores
 
@@ -26,6 +27,10 @@ Usos:
 3. Administrador do projeto
 
 Um administrador do projeto pode criar um projeto, listando quais as habilidades necessárias para ingressá-lo. Além disso, pode, também, fazer a seleção dos participantes que aplicarem para entrar em um projeto.
+
+4. Gateway de pagamento
+
+API utilizada para processar os pagamentos dos planos.
 
 Usos:
 - Publicar um projeto
