@@ -1,1 +1,1 @@
-![Diagrama de Classes](https://raw.githubusercontent.com/brunoorlandin/projetocc5511/main/ConnectFyClassDiagram-2.png)
+![Diagrama de Classes](https://raw.githubusercontent.com/brunoorlandin/projetocc5511/main/ConnectFyClassDiagra3.png)
