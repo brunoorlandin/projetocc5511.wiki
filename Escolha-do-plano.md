@@ -39,4 +39,4 @@ Ação do ator                  | Ações do sistema
 Ação do ator                  | Ações do sistema
 ---------------------------   | ---------------------------
 ---------------------------                 | (1.) Sistema nega os dados de pagamento do usuário.
----------------------------                 | (2.) Usuário confirma dados de pagamento.
+(2.) Usuário confirma dados de pagamento.   | 
