@@ -20,11 +20,10 @@
 Ação do ator| Ações do sistema
 ---------------------------         | ---------------------------
 (1) Usuário preenche seus dados.    |
----------------------------         | (2) Sistema verifica se todos os dados foram preenchidos.
----------------------------         | (3) [UC002 - Escolha do plano](https://github.com/brunoorlandin/projetocc5511/wiki/Escolha-do-plano)
-(4) Usuário escolhe suas habilidades. | ---------------------------
----------------------------          | (5) Sistema verifica se pelo menos uma habilidade foi escolhida.
----------------------------          | (6) Sistema finaliza o cadastro e notifica o usuário.
+(2) Usuário escolhe suas habilidades. | ---------------------------
+---------------------------         | (3) Sistema verifica se todos os dados foram preenchidos.
+---------------------------         | (4) [UC002 - Escolha do plano](https://github.com/brunoorlandin/projetocc5511/wiki/Escolha-do-plano)
+---------------------------          | (5) Sistema finaliza o cadastro e notifica o usuário.
 
 # Fluxo alternativo 1
 
