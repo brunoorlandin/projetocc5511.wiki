@@ -34,10 +34,10 @@ Especificação dos casos de uso
 
 Diagramas de Sequência
 
-- [D.S. UC001 - Aplicar para um projeto](https://github.com/brunoorlandin/projetocc5511/wiki/D.S-UC001---Aplicar-para-um-projeto)
+- [D.S. UC001 - Aplicar para um projeto](https://github.com/brunoorlandin/projetocc5511/wiki/D.S.-UC001---Aplicar-para-um-projeto)
 - [D.S. UC002 - Escolha do plano]()
 - [D.S. UC003 - Seleção dos participantes]()
-- [D.S. UC004 - Publicar um projeto]()
+- [D.S. UC004 - Publicar um projeto](https://github.com/brunoorlandin/projetocc5511/wiki/D.S.-UC004---Publicar-um-projeto)
 - [D.S. UC005 - Cadastro]()
 
 
