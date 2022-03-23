@@ -1,0 +1,1 @@
+![D.S. UC001 - Aplicar para um projeto](https://raw.githubusercontent.com/brunoorlandin/projetocc5511/main/diagrama-sequencia-uc001.png)
