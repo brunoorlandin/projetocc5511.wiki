@@ -1,0 +1,1 @@
+![D.S. UC002 - Escolha do plano e D.S. UC005 - Cadastro](https://raw.githubusercontent.com/brunoorlandin/projetocc5511/main/DiagramaSequenciaUC002.png)
