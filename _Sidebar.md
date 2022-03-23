@@ -32,6 +32,15 @@ Especificação dos casos de uso
 - [UC004 - Publicar um projeto](https://github.com/brunoorlandin/projetocc5511/wiki/UC004---Publicar-um-projeto)
 - [UC005 - Cadastro](https://github.com/brunoorlandin/projetocc5511/wiki/UC004---Cadastro)
 
+Diagramas de Sequência
+
+- [D.S. UC001 - Aplicar para um projeto](https://github.com/brunoorlandin/projetocc5511/wiki/D.S-UC001---Aplicar-para-um-projeto)
+- [D.S. UC002 - Escolha do plano]()
+- [D.S. UC003 - Seleção dos participantes]()
+- [D.S. UC004 - Publicar um projeto]()
+- [D.S. UC005 - Cadastro]()
+
+
 Diagrama de Domínio
 
 - [Diagrama](https://github.com/brunoorlandin/projetocc5511/wiki/Diagrama-de-Dom%C3%ADnio)
