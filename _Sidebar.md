@@ -36,7 +36,7 @@ Diagramas de Sequência
 
 - [D.S. UC001 - Aplicar para um projeto](https://github.com/brunoorlandin/projetocc5511/wiki/D.S.-UC001---Aplicar-para-um-projeto)
 - [D.S. UC002 - Escolha do plano e D.S. UC005 - Cadastro](https://github.com/brunoorlandin/projetocc5511/wiki/D.S.-UC002---Escolha-do-plano-e-D.S.-UC005---Cadastro)
-- [D.S. UC003 - Seleção dos participantes]()
+- [D.S. UC003 - Seleção dos participantes](https://github.com/brunoorlandin/projetocc5511/wiki/UC003---Sele%C3%A7%C3%A3o-dos-participantes)
 - [D.S. UC004 - Publicar um projeto](https://github.com/brunoorlandin/projetocc5511/wiki/D.S.-UC004---Publicar-um-projeto)
 
 
