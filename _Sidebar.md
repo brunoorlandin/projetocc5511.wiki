@@ -39,6 +39,13 @@ Diagramas de Sequência
 - [D.S. UC003 - Seleção dos participantes](https://github.com/brunoorlandin/projetocc5511/wiki/UC003---Sele%C3%A7%C3%A3o-dos-participantes)
 - [D.S. UC004 - Publicar um projeto](https://github.com/brunoorlandin/projetocc5511/wiki/D.S.-UC004---Publicar-um-projeto)
 
+Diagramas de Estado
+
+- [Payment](https://github.com/brunoorlandin/projetocc5511/wiki/D.E.-Payment)
+- [User](https://github.com/brunoorlandin/projetocc5511/wiki/D.E.-User)
+- [Skills](https://github.com/brunoorlandin/projetocc5511/wiki/D.E.-Skills)
+- [Plano](https://github.com/brunoorlandin/projetocc5511/wiki/D.E.-Plano)
+- [Projeto](https://github.com/brunoorlandin/projetocc5511/wiki/D.E.-Projeto)
 
 Diagrama de Domínio
 
