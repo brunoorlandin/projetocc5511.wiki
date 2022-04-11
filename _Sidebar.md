@@ -42,7 +42,8 @@ Diagramas de Sequência
 Diagramas de Estado
 
 - [Payment](https://github.com/brunoorlandin/projetocc5511/wiki/D.E.-Payment)
-- [User](https://github.com/brunoorlandin/projetocc5511/wiki/D.E.-User)
+- [Pessoa com interesse](https://github.com/brunoorlandin/projetocc5511/wiki/D.E.-Pessoa-com-interesse)
+- [Administrador de Projeto](https://github.com/brunoorlandin/projetocc5511/wiki/D.E.-Administrador-de-Projeto)
 - [Skills](https://github.com/brunoorlandin/projetocc5511/wiki/D.E.-Skills)
 - [Plano](https://github.com/brunoorlandin/projetocc5511/wiki/D.E.-Plano)
 - [Projeto](https://github.com/brunoorlandin/projetocc5511/wiki/D.E.-Projeto)
