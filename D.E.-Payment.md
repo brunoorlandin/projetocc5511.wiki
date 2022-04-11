@@ -1,1 +1,1 @@
-![Diagrama de Estados Payment](https://raw.githubusercontent.com/brunoorlandin/projetocc5511/main/DiagramaEstadosConnectFyPayment.drawio.png)
+![Diagrama de Estados Payment](https://raw.githubusercontent.com/brunoorlandin/projetocc5511/3d748d7f24c7c33978ef1c133dd3adabe4f7d4c1/DiagramaEstadosConnectFyPayment.jpg)
