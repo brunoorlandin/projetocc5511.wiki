@@ -1,1 +1,1 @@
-D.E. Plano
+![Diagrama de Estados Plano](https://raw.githubusercontent.com/brunoorlandin/projetocc5511/main/DiagramaEstadosConnectfyPlano.drawio.png)
