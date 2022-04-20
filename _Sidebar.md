@@ -57,7 +57,7 @@ Diagrama de Atividade
 
 - [Diagrama de Atividade do Sistema](https://github.com/brunoorlandin/projetocc5511/wiki/Diagrama-de-Atividade-do-Sistema)
 - [Diagrama de Atividade da Escolha do Plano](https://github.com/brunoorlandin/projetocc5511/wiki/Diagrama-de-Atividade-da-Escolha-Plano)
-- [Diagrama de Atividade de Publicar Projeto]()
+- [Diagrama de Atividade de Publicar Projeto](https://github.com/brunoorlandin/projetocc5511/wiki/Diagrama-de-Atividade-de-Publicar-Projeto)
 
 Modelos de Projeto
 - [UC001 - Aplicar para um projeto](https://github.com/brunoorlandin/projetocc5511/wiki/Modelo-de-Projeto---UC001)
